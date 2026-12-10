@@ -8,5 +8,5 @@ for _ in range(next(g)):
  b=[]
  for _ in range(next(g)):
   j=bisect_left(b,x:=next(g));b[j:j+1]=x,
- r+=[str(len(b))]
+ r+=str(len(b)),
 open(O+'/'+f[:-2]+'out','w').write('\n'.join(r))
